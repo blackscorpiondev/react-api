@@ -1,70 +1,58 @@
-# Getting Started with Create React App
+# Annuaire des Utilisateurs
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Une application React qui affiche une liste d'utilisateurs provenant de l'API JSONPlaceholder dans un tableau moderne et élégant.
 
-## Available Scripts
+## Description
 
-In the project directory, you can run:
+Cette application a été développée dans le cadre d'un exercice pratique pour apprendre à consommer des API avec React. Elle utilise les hooks React (useState et useEffect) pour gérer l'état et le cycle de vie des composants, et Axios pour effectuer des requêtes HTTP.
 
-### `npm start`
+## Fonctionnalités
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Affichage d'une liste d'utilisateurs sous forme de tableau
+- Séparation automatique du nom complet en prénom et nom
+- Affichage des informations complètes : ID, nom, prénom, email, téléphone et entreprise
+- Design moderne et responsive avec effets de survol
+- Gestion des états de chargement et d'erreur
+- Animation de chargement pendant la récupération des données
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Technologies utilisées
 
-### `npm test`
+- React (avec hooks)
+- Axios (pour les requêtes HTTP)
+- CSS3 (pour le style et les animations)
+- JSONPlaceholder API (source de données)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Structure du projet
 
-### `npm run build`
+```
+src/
+├── components/
+│   ├── UserList.js    # Composant principal qui récupère et affiche les utilisateurs
+│   └── UserCard.js    # Composant pour l'affichage individuel des utilisateurs
+├── App.js             # Composant racine de l'application
+├── styles.css         # Styles globaux de l'application
+└── tableStyles.css    # Styles spécifiques pour le tableau
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Installation et exécution
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+1. Clonez ce dépôt sur votre machine locale
+2. Naviguez vers le répertoire du projet
+3. Installez les dépendances avec la commande :
+   ```
+   npm install
+   ```
+4. Lancez l'application en mode développement avec :
+   ```
+   npm start
+   ```
+   L'application sera accessible à l'adresse [http://localhost:3000](http://localhost:3000).
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## API utilisée
 
-### `npm run eject`
+Cette application utilise l'API JSONPlaceholder pour récupérer les données des utilisateurs :
+- URL : https://jsonplaceholder.typicode.com/users
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Crédits
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Projet réalisé dans le cadre d'un exercice pratique sur la consommation d'API avec React.
